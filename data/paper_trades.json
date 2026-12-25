@@ -17,7 +17,7 @@
       "entry_time": "2026-11-11T15:26:54.852693+05:30",
       "lot_size": 125,
       "qty": 1,
-      "current_price": 1070.4
+      "current_price": 1070.3
     },
     {
       "id": "ab2cb2ee",
@@ -36,7 +36,7 @@
       "entry_time": "2026-12-17T14:29:46.080614+05:30",
       "lot_size": 175,
       "qty": 1,
-      "current_price": 2473.0
+      "current_price": 2468.2
     },
     {
       "id": "f67fa874",
@@ -55,45 +55,7 @@
       "entry_time": "2026-12-17T14:29:46.080614+05:30",
       "lot_size": 125,
       "qty": 1,
-      "current_price": 1070.4
-    },
-    {
-      "id": "c3e821c5",
-      "symbol": "TCS",
-      "yf_ticker": "TCS.NS",
-      "segment": "Equity",
-      "tf": "5M",
-      "strategy": "ORB",
-      "direction": "LONG",
-      "entry": 2508.2,
-      "target": 2558.0,
-      "stop": 2469.8,
-      "rr": 1.3,
-      "score": 2,
-      "reason": "ORB \u2191 range=33 RR=1.3",
-      "entry_time": "2026-12-18T14:27:38.244746+05:30",
-      "lot_size": 175,
-      "qty": 1,
-      "current_price": 2473.0
-    },
-    {
-      "id": "4762ff73",
-      "symbol": "TCS",
-      "yf_ticker": "TCS.NS",
-      "segment": "Equity",
-      "tf": "15M",
-      "strategy": "ORB_15",
-      "direction": "LONG",
-      "entry": 2508.2,
-      "target": 2558.0,
-      "stop": 2469.8,
-      "rr": 1.3,
-      "score": 7,
-      "reason": "ORB15 \u2191 range=33 E20=2508",
-      "entry_time": "2026-12-18T14:27:38.244746+05:30",
-      "lot_size": 175,
-      "qty": 1,
-      "current_price": 2473.0
+      "current_price": 1070.3
     },
     {
       "id": "ff793f68",
@@ -112,7 +74,7 @@
       "entry_time": "2026-12-18T14:27:38.244746+05:30",
       "lot_size": 350,
       "qty": 1,
-      "current_price": 2137.7
+      "current_price": 2140.9
     },
     {
       "id": "feed72eb",
@@ -131,7 +93,7 @@
       "entry_time": "2026-12-21T15:21:31.867538+05:30",
       "lot_size": 35,
       "qty": 1,
-      "current_price": 62941.7
+      "current_price": 62913.95
     },
     {
       "id": "e6d725af",
@@ -150,7 +112,7 @@
       "entry_time": "2026-12-21T15:21:31.867538+05:30",
       "lot_size": 35,
       "qty": 1,
-      "current_price": 62941.7
+      "current_price": 62913.95
     },
     {
       "id": "d142f2c7",
@@ -169,7 +131,7 @@
       "entry_time": "2026-12-21T15:21:31.867538+05:30",
       "lot_size": 250,
       "qty": 1,
-      "current_price": 1228.5
+      "current_price": 1227.9
     },
     {
       "id": "4cbc6ac1",
@@ -188,7 +150,7 @@
       "entry_time": "2026-12-21T15:21:31.867538+05:30",
       "lot_size": 700,
       "qty": 1,
-      "current_price": 1630.3
+      "current_price": 1630.0
     },
     {
       "id": "a17c0f2c",
@@ -207,7 +169,7 @@
       "entry_time": "2026-12-21T15:21:31.867538+05:30",
       "lot_size": 700,
       "qty": 1,
-      "current_price": 1630.3
+      "current_price": 1630.0
     },
     {
       "id": "db0d9051",
@@ -226,7 +188,7 @@
       "entry_time": "2026-12-21T15:21:31.867538+05:30",
       "lot_size": 700,
       "qty": 1,
-      "current_price": 1630.3
+      "current_price": 1630.0
     },
     {
       "id": "d03b86cf",
@@ -245,7 +207,7 @@
       "entry_time": "2026-12-21T15:21:31.867538+05:30",
       "lot_size": 350,
       "qty": 1,
-      "current_price": 2137.7
+      "current_price": 2140.9
     },
     {
       "id": "27708a15",
@@ -264,7 +226,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 35,
       "qty": 1,
-      "current_price": 62941.7
+      "current_price": 62913.95
     },
     {
       "id": "360c367e",
@@ -283,7 +245,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 250,
       "qty": 1,
-      "current_price": 1228.5
+      "current_price": 1227.9
     },
     {
       "id": "9e30cd07",
@@ -302,7 +264,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 250,
       "qty": 1,
-      "current_price": 1228.5
+      "current_price": 1227.9
     },
     {
       "id": "8bb140f4",
@@ -321,7 +283,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 250,
       "qty": 1,
-      "current_price": 1228.5
+      "current_price": 1227.9
     },
     {
       "id": "bfc60d5c",
@@ -340,7 +302,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 550,
       "qty": 1,
-      "current_price": 860.45
+      "current_price": 857.4
     },
     {
       "id": "a74a251d",
@@ -359,7 +321,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 550,
       "qty": 1,
-      "current_price": 860.45
+      "current_price": 857.4
     },
     {
       "id": "4eda0fc4",
@@ -378,7 +340,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 750,
       "qty": 1,
-      "current_price": 1093.1
+      "current_price": 1091.8
     },
     {
       "id": "bebe9144",
@@ -397,7 +359,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 750,
       "qty": 1,
-      "current_price": 1093.1
+      "current_price": 1091.8
     },
     {
       "id": "91834e9f",
@@ -416,7 +378,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 750,
       "qty": 1,
-      "current_price": 1093.1
+      "current_price": 1091.8
     },
     {
       "id": "2becd19f",
@@ -435,7 +397,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 150,
       "qty": 1,
-      "current_price": 4232.8
+      "current_price": 4220.0
     },
     {
       "id": "46d7e586",
@@ -454,7 +416,7 @@
       "entry_time": "2026-12-22T15:09:47.969141+05:30",
       "lot_size": 350,
       "qty": 1,
-      "current_price": 2137.7
+      "current_price": 2140.9
     },
     {
       "id": "ed1b94f3",
@@ -473,7 +435,7 @@
       "entry_time": "2026-12-23T14:48:03.452680+05:30",
       "lot_size": 35,
       "qty": 1,
-      "current_price": 62941.7
+      "current_price": 62913.95
     },
     {
       "id": "195e5219",
@@ -492,7 +454,7 @@
       "entry_time": "2026-12-23T14:48:03.452680+05:30",
       "lot_size": 35,
       "qty": 1,
-      "current_price": 62941.7
+      "current_price": 62913.95
     },
     {
       "id": "03fa6372",
@@ -511,26 +473,7 @@
       "entry_time": "2026-12-23T14:48:03.452680+05:30",
       "lot_size": 250,
       "qty": 1,
-      "current_price": 1228.5
-    },
-    {
-      "id": "fee6cca1",
-      "symbol": "HDFCBANK",
-      "yf_ticker": "HDFCBANK.NS",
-      "segment": "Equity",
-      "tf": "1H",
-      "strategy": "VWAP_TREND",
-      "direction": "LONG",
-      "entry": 863.8,
-      "target": 877.77,
-      "stop": 857.58,
-      "rr": 2.25,
-      "score": 6,
-      "reason": "VWAP trend \u2191 3-bar VWAP=859",
-      "entry_time": "2026-12-23T14:48:03.452680+05:30",
-      "lot_size": 550,
-      "qty": 1,
-      "current_price": 860.45
+      "current_price": 1227.9
     },
     {
       "id": "6dc60be0",
@@ -549,7 +492,7 @@
       "entry_time": "2026-12-23T14:48:03.452680+05:30",
       "lot_size": 400,
       "qty": 1,
-      "current_price": 1084.0
+      "current_price": 1080.0
     },
     {
       "id": "2fa8f6c4",
@@ -568,7 +511,7 @@
       "entry_time": "2026-12-23T14:48:03.452680+05:30",
       "lot_size": 750,
       "qty": 1,
-      "current_price": 1093.1
+      "current_price": 1091.8
     },
     {
       "id": "61d7e1c3",
@@ -587,7 +530,7 @@
       "entry_time": "2026-12-23T14:48:03.452680+05:30",
       "lot_size": 625,
       "qty": 1,
-      "current_price": 1393.4
+      "current_price": 1391.1
     },
     {
       "id": "b8d7e1aa",
@@ -606,7 +549,7 @@
       "entry_time": "2026-12-23T14:48:03.452680+05:30",
       "lot_size": 100,
       "qty": 1,
-      "current_price": 13227.0
+      "current_price": 13208.0
     },
     {
       "id": "fc179ae3",
@@ -625,7 +568,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 75,
       "qty": 1,
-      "current_price": 25271.1
+      "current_price": 25263.65
     },
     {
       "id": "53750894",
@@ -644,7 +587,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 75,
       "qty": 1,
-      "current_price": 25271.1
+      "current_price": 25263.65
     },
     {
       "id": "1e9572c4",
@@ -663,7 +606,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 75,
       "qty": 1,
-      "current_price": 25271.1
+      "current_price": 25263.65
     },
     {
       "id": "6428257a",
@@ -682,7 +625,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 20,
       "qty": 1,
-      "current_price": 82259.37
+      "current_price": 82141.19
     },
     {
       "id": "d60d0974",
@@ -701,7 +644,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 20,
       "qty": 1,
-      "current_price": 82259.37
+      "current_price": 82141.19
     },
     {
       "id": "97a457da",
@@ -720,7 +663,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 250,
       "qty": 1,
-      "current_price": 1228.5
+      "current_price": 1227.9
     },
     {
       "id": "cf1134fc",
@@ -739,7 +682,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 175,
       "qty": 1,
-      "current_price": 2473.4
+      "current_price": 2468.2
     },
     {
       "id": "2765b2e4",
@@ -758,7 +701,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 400,
       "qty": 1,
-      "current_price": 1084.0
+      "current_price": 1080.0
     },
     {
       "id": "fe5fc1d5",
@@ -777,7 +720,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 700,
       "qty": 1,
-      "current_price": 1630.3
+      "current_price": 1630.0
     },
     {
       "id": "8045a9d0",
@@ -796,7 +739,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 700,
       "qty": 1,
-      "current_price": 1630.3
+      "current_price": 1630.0
     },
     {
       "id": "cfe09ec2",
@@ -815,7 +758,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 750,
       "qty": 1,
-      "current_price": 1093.5
+      "current_price": 1091.8
     },
     {
       "id": "46e1045a",
@@ -834,7 +777,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 625,
       "qty": 1,
-      "current_price": 1393.3
+      "current_price": 1391.1
     },
     {
       "id": "a10c00f7",
@@ -853,7 +796,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 1500,
       "qty": 1,
-      "current_price": 181.96
+      "current_price": 181.79
     },
     {
       "id": "92b27776",
@@ -872,7 +815,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 3200,
       "qty": 1,
-      "current_price": 295.8
+      "current_price": 295.9
     },
     {
       "id": "242270c7",
@@ -891,7 +834,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 3200,
       "qty": 1,
-      "current_price": 295.8
+      "current_price": 295.9
     },
     {
       "id": "e1debaf9",
@@ -910,45 +853,7 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 125,
       "qty": 1,
-      "current_price": 1070.4
-    },
-    {
-      "id": "f2cd1a49",
-      "symbol": "LT",
-      "yf_ticker": "LT.NS",
-      "segment": "Equity",
-      "tf": "5M",
-      "strategy": "5EMA_CROSS",
-      "direction": "LONG",
-      "entry": 4232.3,
-      "target": 4241.51,
-      "stop": 4227.88,
-      "rr": 2.08,
-      "score": 7,
-      "reason": "5EMA\u00d720EMA bull | E5=4232",
-      "entry_time": "2026-12-24T15:05:14.597488+05:30",
-      "lot_size": 150,
-      "qty": 1,
-      "current_price": 4232.3
-    },
-    {
-      "id": "58c78eef",
-      "symbol": "LT",
-      "yf_ticker": "LT.NS",
-      "segment": "Equity",
-      "tf": "5M",
-      "strategy": "VWAP_BOUNCE",
-      "direction": "LONG",
-      "entry": 4232.3,
-      "target": 4237.82,
-      "stop": 4229.02,
-      "rr": 1.69,
-      "score": 6,
-      "reason": "VWAP bounce \u2191 VWAP=4231",
-      "entry_time": "2026-12-24T15:05:14.597488+05:30",
-      "lot_size": 150,
-      "qty": 1,
-      "current_price": 4232.3
+      "current_price": 1070.3
     },
     {
       "id": "18bced65",
@@ -967,257 +872,295 @@
       "entry_time": "2026-12-24T15:05:14.597488+05:30",
       "lot_size": 700,
       "qty": 1,
-      "current_price": 1387.3
+      "current_price": 1390.4
     },
     {
-      "id": "bf2f1633",
-      "symbol": "SUNPHARMA",
-      "yf_ticker": "SUNPHARMA.NS",
-      "segment": "Equity",
-      "tf": "15M",
-      "strategy": "EMA_PULLBACK",
-      "direction": "SHORT",
-      "entry": 2136.7,
-      "target": 2127.61,
-      "stop": 2140.7,
-      "rr": 2.27,
-      "score": 8,
-      "reason": "EMA pull \u2193 E5=2138 E20=2142",
-      "entry_time": "2026-12-24T15:05:14.597488+05:30",
-      "lot_size": 350,
-      "qty": 1,
-      "current_price": 2136.7
-    }
-  ],
-  "closed_trades": [
-    {
-      "id": "6cfbd743",
-      "symbol": "HDFCBANK",
-      "yf_ticker": "HDFCBANK.NS",
-      "segment": "Equity",
-      "tf": "1H",
-      "strategy": "KEY_LEVEL",
-      "direction": "SHORT",
-      "entry": 685.8,
-      "target": 676.88,
-      "stop": 689.23,
-      "rr": 2.6,
-      "score": 7,
-      "reason": "PDL break \u2193 PDL=687",
-      "entry_time": "2026-10-26T13:42:43.096707+05:30",
-      "lot_size": 550,
-      "qty": 1,
-      "current_price": 691.55,
-      "exit_price": 689.23,
-      "exit_reason": "STOP_LOSS",
-      "exit_time": "2026-10-30T14:41:03.112291+05:30",
-      "pnl_pts": -3.43,
-      "pnl_rs": -1886.5,
-      "won": false,
-      "Symbol": "HDFCBANK",
-      "Segment": "Equity",
-      "TF": "1h",
-      "Strategy": "KEY_LEVEL",
-      "Direction": "SHORT",
-      "Entry \u20b9": 685.8,
-      "Exit \u20b9": 689.23,
-      "Net PnL \u20b9": -1886.5,
-      "PnL %": -0.5,
-      "Charges \u20b9": 0,
-      "Date": "2026-10-26",
-      "Exit Reason": "STOP_LOSS",
-      "Qty": 1
-    },
-    {
-      "id": "01c4d8d9",
+      "id": "8ce1118d",
       "symbol": "SENSEX",
       "yf_ticker": "^BSESN",
       "segment": "Futures",
-      "tf": "15M",
-      "strategy": "ORB_15",
-      "direction": "LONG",
-      "entry": 73295.92,
-      "target": 73992.54,
-      "stop": 72815.16,
-      "rr": 1.45,
-      "score": 7,
-      "reason": "ORB15 \u2191 range=464 E20=73231",
-      "entry_time": "2026-10-28T14:35:09.473772+05:30",
-      "lot_size": 20,
-      "qty": 1,
-      "current_price": 74540.79,
-      "exit_price": 73992.54,
-      "exit_reason": "TARGET_HIT",
-      "exit_time": "2026-10-30T14:41:03.366055+05:30",
-      "pnl_pts": 696.62,
-      "pnl_rs": 13932.4,
-      "won": true,
-      "Symbol": "SENSEX",
-      "Segment": "Futures",
-      "TF": "15m",
-      "Strategy": "ORB_15",
-      "Direction": "LONG",
-      "Entry \u20b9": 73295.92,
-      "Exit \u20b9": 73992.54,
-      "Net PnL \u20b9": 13932.4,
-      "PnL %": 0.95,
-      "Charges \u20b9": 0,
-      "Date": "2026-10-28",
-      "Exit Reason": "TARGET_HIT",
-      "Qty": 1
-    },
-    {
-      "id": "46e04c74",
-      "symbol": "SENSEX",
-      "yf_ticker": "^BSESN",
-      "segment": "Futures",
-      "tf": "1H",
-      "strategy": "VWAP_TREND",
-      "direction": "LONG",
-      "entry": 73295.92,
-      "target": 74139.41,
-      "stop": 73025.32,
-      "rr": 3.12,
+      "tf": "5M",
+      "strategy": "VWAP_BOUNCE",
+      "direction": "SHORT",
+      "entry": 82141.19,
+      "target": 81635.97,
+      "stop": 82557.98,
+      "rr": 1.21,
       "score": 6,
-      "reason": "VWAP trend \u2191 3-bar VWAP=73127",
-      "entry_time": "2026-10-28T14:35:09.473772+05:30",
+      "reason": "VWAP bounce \u2193 VWAP=82356",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
       "lot_size": 20,
       "qty": 1,
-      "current_price": 74540.79,
-      "exit_price": 74139.41,
-      "exit_reason": "TARGET_HIT",
-      "exit_time": "2026-10-30T14:41:03.398055+05:30",
-      "pnl_pts": 843.49,
-      "pnl_rs": 16869.8,
-      "won": true,
-      "Symbol": "SENSEX",
-      "Segment": "Futures",
-      "TF": "1h",
-      "Strategy": "VWAP_TREND",
-      "Direction": "LONG",
-      "Entry \u20b9": 73295.92,
-      "Exit \u20b9": 74139.41,
-      "Net PnL \u20b9": 16869.8,
-      "PnL %": 1.15,
-      "Charges \u20b9": 0,
-      "Date": "2026-10-28",
-      "Exit Reason": "TARGET_HIT",
-      "Qty": 1
+      "current_price": 82141.19
     },
     {
-      "id": "8b2ec8fe",
+      "id": "9aa8f9d3",
       "symbol": "TCS",
       "yf_ticker": "TCS.NS",
       "segment": "Equity",
       "tf": "5M",
-      "strategy": "ORB",
-      "direction": "LONG",
-      "entry": 2449.2,
-      "target": 2498.85,
-      "stop": 2414.0,
-      "rr": 1.41,
-      "score": 2,
-      "reason": "ORB \u2191 range=33 RR=1.4",
-      "entry_time": "2026-10-28T14:35:09.473772+05:30",
+      "strategy": "5EMA_CROSS",
+      "direction": "SHORT",
+      "entry": 2468.2,
+      "target": 2455.08,
+      "stop": 2474.5,
+      "rr": 2.08,
+      "score": 7,
+      "reason": "5EMA\u00d720EMA bear | E5=2471",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
       "lot_size": 175,
       "qty": 1,
-      "current_price": 2518.7,
-      "exit_price": 2498.85,
-      "exit_reason": "TARGET_HIT",
-      "exit_time": "2026-10-30T14:41:03.762077+05:30",
-      "pnl_pts": 49.65,
-      "pnl_rs": 8688.75,
-      "won": true,
-      "Symbol": "TCS",
-      "Segment": "Equity",
-      "TF": "5m",
-      "Strategy": "ORB",
-      "Direction": "LONG",
-      "Entry \u20b9": 2449.2,
-      "Exit \u20b9": 2498.85,
-      "Net PnL \u20b9": 8688.75,
-      "PnL %": 2.03,
-      "Charges \u20b9": 0,
-      "Date": "2026-10-28",
-      "Exit Reason": "TARGET_HIT",
-      "Qty": 1
+      "current_price": 2468.2
     },
     {
-      "id": "0b46190e",
+      "id": "9329fa3b",
       "symbol": "TCS",
       "yf_ticker": "TCS.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "INSIDE_BAR",
+      "direction": "SHORT",
+      "entry": 2468.2,
+      "target": 2456.2,
+      "stop": 2476.0,
+      "rr": 1.54,
+      "score": 7,
+      "reason": "Inside bar break \u2193 range=6",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 175,
+      "qty": 1,
+      "current_price": 2468.2
+    },
+    {
+      "id": "f7a9eb4b",
+      "symbol": "HDFCBANK",
+      "yf_ticker": "HDFCBANK.NS",
       "segment": "Equity",
       "tf": "15M",
       "strategy": "ORB_15",
-      "direction": "LONG",
-      "entry": 2449.2,
-      "target": 2498.85,
-      "stop": 2414.0,
-      "rr": 1.41,
+      "direction": "SHORT",
+      "entry": 857.4,
+      "target": 847.65,
+      "stop": 864.4,
+      "rr": 1.39,
       "score": 7,
-      "reason": "ORB15 \u2191 range=33 E20=2449",
-      "entry_time": "2026-10-28T14:35:09.473772+05:30",
-      "lot_size": 175,
+      "reason": "ORB15 \u2193 range=6 E20=860",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 550,
       "qty": 1,
-      "current_price": 2518.7,
-      "exit_price": 2498.85,
-      "exit_reason": "TARGET_HIT",
-      "exit_time": "2026-10-30T14:41:03.792383+05:30",
-      "pnl_pts": 49.65,
-      "pnl_rs": 8688.75,
-      "won": true,
-      "Symbol": "TCS",
-      "Segment": "Equity",
-      "TF": "15m",
-      "Strategy": "ORB_15",
-      "Direction": "LONG",
-      "Entry \u20b9": 2449.2,
-      "Exit \u20b9": 2498.85,
-      "Net PnL \u20b9": 8688.75,
-      "PnL %": 2.03,
-      "Charges \u20b9": 0,
-      "Date": "2026-10-28",
-      "Exit Reason": "TARGET_HIT",
-      "Qty": 1
+      "current_price": 857.4
     },
     {
-      "id": "867b9c53",
-      "symbol": "TCS",
-      "yf_ticker": "TCS.NS",
+      "id": "be9e5a30",
+      "symbol": "HDFCBANK",
+      "yf_ticker": "HDFCBANK.NS",
+      "segment": "Equity",
+      "tf": "15M",
+      "strategy": "EMA_PULLBACK",
+      "direction": "SHORT",
+      "entry": 857.4,
+      "target": 853.7,
+      "stop": 860.31,
+      "rr": 1.27,
+      "score": 8,
+      "reason": "EMA pull \u2193 E5=859 E20=860",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 550,
+      "qty": 1,
+      "current_price": 857.4
+    },
+    {
+      "id": "66534e30",
+      "symbol": "INFY",
+      "yf_ticker": "INFY.NS",
+      "segment": "Equity",
+      "tf": "15M",
+      "strategy": "EMA_PULLBACK",
+      "direction": "SHORT",
+      "entry": 1080.0,
+      "target": 1073.85,
+      "stop": 1084.17,
+      "rr": 1.48,
+      "score": 8,
+      "reason": "EMA pull \u2193 E5=1083 E20=1087",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 400,
+      "qty": 1,
+      "current_price": 1080.0
+    },
+    {
+      "id": "48a57faa",
+      "symbol": "SBIN",
+      "yf_ticker": "SBIN.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "5EMA_CROSS",
+      "direction": "SHORT",
+      "entry": 1091.8,
+      "target": 1088.37,
+      "stop": 1093.44,
+      "rr": 2.08,
+      "score": 7,
+      "reason": "5EMA\u00d720EMA bear | E5=1093",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 750,
+      "qty": 1,
+      "current_price": 1091.8
+    },
+    {
+      "id": "3c87b88a",
+      "symbol": "SBIN",
+      "yf_ticker": "SBIN.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "INSIDE_BAR",
+      "direction": "SHORT",
+      "entry": 1091.8,
+      "target": 1089.4,
+      "stop": 1093.5,
+      "rr": 1.41,
+      "score": 7,
+      "reason": "Inside bar break \u2193 range=1",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 750,
+      "qty": 1,
+      "current_price": 1091.8
+    },
+    {
+      "id": "ac5f3719",
+      "symbol": "AXISBANK",
+      "yf_ticker": "AXISBANK.NS",
+      "segment": "Equity",
+      "tf": "15M",
+      "strategy": "EMA_PULLBACK",
+      "direction": "SHORT",
+      "entry": 1391.1,
+      "target": 1384.74,
+      "stop": 1394.54,
+      "rr": 1.85,
+      "score": 8,
+      "reason": "EMA pull \u2193 E5=1393 E20=1395",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 625,
+      "qty": 1,
+      "current_price": 1391.1
+    },
+    {
+      "id": "99c66e86",
+      "symbol": "AXISBANK",
+      "yf_ticker": "AXISBANK.NS",
       "segment": "Equity",
       "tf": "1H",
       "strategy": "VWAP_TREND",
-      "direction": "LONG",
-      "entry": 2449.2,
-      "target": 2507.15,
-      "stop": 2427.65,
-      "rr": 2.69,
+      "direction": "SHORT",
+      "entry": 1391.1,
+      "target": 1374.29,
+      "stop": 1396.8,
+      "rr": 2.95,
       "score": 6,
-      "reason": "VWAP trend \u2191 3-bar VWAP=2435",
-      "entry_time": "2026-10-28T14:35:09.473772+05:30",
-      "lot_size": 175,
+      "reason": "VWAP trend \u2193 3-bar VWAP=1395",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 625,
       "qty": 1,
-      "current_price": 2518.7,
-      "exit_price": 2507.15,
-      "exit_reason": "TARGET_HIT",
-      "exit_time": "2026-10-30T14:41:03.822805+05:30",
-      "pnl_pts": 57.95,
-      "pnl_rs": 10141.25,
-      "won": true,
-      "Symbol": "TCS",
-      "Segment": "Equity",
-      "TF": "1h",
-      "Strategy": "VWAP_TREND",
-      "Direction": "LONG",
-      "Entry \u20b9": 2449.2,
-      "Exit \u20b9": 2507.15,
-      "Net PnL \u20b9": 10141.25,
-      "PnL %": 2.37,
-      "Charges \u20b9": 0,
-      "Date": "2026-10-28",
-      "Exit Reason": "TARGET_HIT",
-      "Qty": 1
+      "current_price": 1391.1
     },
+    {
+      "id": "d8449ad6",
+      "symbol": "WIPRO",
+      "yf_ticker": "WIPRO.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "INSIDE_BAR",
+      "direction": "SHORT",
+      "entry": 181.79,
+      "target": 181.41,
+      "stop": 182.0,
+      "rr": 1.81,
+      "score": 7,
+      "reason": "Inside bar break \u2193 range=0",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 1500,
+      "qty": 1,
+      "current_price": 181.79
+    },
+    {
+      "id": "ce3caebb",
+      "symbol": "WIPRO",
+      "yf_ticker": "WIPRO.NS",
+      "segment": "Equity",
+      "tf": "15M",
+      "strategy": "EMA_PULLBACK",
+      "direction": "SHORT",
+      "entry": 181.79,
+      "target": 180.94,
+      "stop": 182.1,
+      "rr": 2.73,
+      "score": 8,
+      "reason": "EMA pull \u2193 E5=182 E20=183",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 1500,
+      "qty": 1,
+      "current_price": 181.79
+    },
+    {
+      "id": "a6f5c8eb",
+      "symbol": "LT",
+      "yf_ticker": "LT.NS",
+      "segment": "Equity",
+      "tf": "15M",
+      "strategy": "EMA_PULLBACK",
+      "direction": "SHORT",
+      "entry": 4220.0,
+      "target": 4203.24,
+      "stop": 4230.38,
+      "rr": 1.61,
+      "score": 8,
+      "reason": "EMA pull \u2193 E5=4226 E20=4233",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 150,
+      "qty": 1,
+      "current_price": 4220.0
+    },
+    {
+      "id": "577123f7",
+      "symbol": "HCLTECH",
+      "yf_ticker": "HCLTECH.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "5EMA_CROSS",
+      "direction": "LONG",
+      "entry": 1390.4,
+      "target": 1394.53,
+      "stop": 1388.42,
+      "rr": 2.08,
+      "score": 7,
+      "reason": "5EMA\u00d720EMA bull | E5=1389",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 700,
+      "qty": 1,
+      "current_price": 1390.4
+    },
+    {
+      "id": "73163729",
+      "symbol": "HCLTECH",
+      "yf_ticker": "HCLTECH.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "INSIDE_BAR",
+      "direction": "LONG",
+      "entry": 1390.4,
+      "target": 1393.4,
+      "stop": 1388.2,
+      "rr": 1.36,
+      "score": 7,
+      "reason": "Inside bar break \u2191 range=2",
+      "entry_time": "2026-12-25T15:08:45.961572+05:30",
+      "lot_size": 700,
+      "qty": 1,
+      "current_price": 1390.4
+    }
+  ],
+  "closed_trades": [
     {
       "id": "ebc881cd",
       "symbol": "TCS",
@@ -8589,9 +8532,237 @@
       "Date": "2026-12-23",
       "Exit Reason": "TARGET_HIT",
       "Qty": 1
+    },
+    {
+      "id": "c3e821c5",
+      "symbol": "TCS",
+      "yf_ticker": "TCS.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "ORB",
+      "direction": "LONG",
+      "entry": 2508.2,
+      "target": 2558.0,
+      "stop": 2469.8,
+      "rr": 1.3,
+      "score": 2,
+      "reason": "ORB \u2191 range=33 RR=1.3",
+      "entry_time": "2026-12-18T14:27:38.244746+05:30",
+      "lot_size": 175,
+      "qty": 1,
+      "current_price": 2468.2,
+      "exit_price": 2469.8,
+      "exit_reason": "STOP_LOSS",
+      "exit_time": "2026-12-25T15:08:42.494373+05:30",
+      "pnl_pts": -38.4,
+      "pnl_rs": -6720.0,
+      "won": false,
+      "Symbol": "TCS",
+      "Segment": "Equity",
+      "TF": "5m",
+      "Strategy": "ORB",
+      "Direction": "LONG",
+      "Entry \u20b9": 2508.2,
+      "Exit \u20b9": 2469.8,
+      "Net PnL \u20b9": -6720.0,
+      "PnL %": -1.53,
+      "Charges \u20b9": 0,
+      "Date": "2026-12-18",
+      "Exit Reason": "STOP_LOSS",
+      "Qty": 1
+    },
+    {
+      "id": "4762ff73",
+      "symbol": "TCS",
+      "yf_ticker": "TCS.NS",
+      "segment": "Equity",
+      "tf": "15M",
+      "strategy": "ORB_15",
+      "direction": "LONG",
+      "entry": 2508.2,
+      "target": 2558.0,
+      "stop": 2469.8,
+      "rr": 1.3,
+      "score": 7,
+      "reason": "ORB15 \u2191 range=33 E20=2508",
+      "entry_time": "2026-12-18T14:27:38.244746+05:30",
+      "lot_size": 175,
+      "qty": 1,
+      "current_price": 2468.2,
+      "exit_price": 2469.8,
+      "exit_reason": "STOP_LOSS",
+      "exit_time": "2026-12-25T15:08:42.512613+05:30",
+      "pnl_pts": -38.4,
+      "pnl_rs": -6720.0,
+      "won": false,
+      "Symbol": "TCS",
+      "Segment": "Equity",
+      "TF": "15m",
+      "Strategy": "ORB_15",
+      "Direction": "LONG",
+      "Entry \u20b9": 2508.2,
+      "Exit \u20b9": 2469.8,
+      "Net PnL \u20b9": -6720.0,
+      "PnL %": -1.53,
+      "Charges \u20b9": 0,
+      "Date": "2026-12-18",
+      "Exit Reason": "STOP_LOSS",
+      "Qty": 1
+    },
+    {
+      "id": "fee6cca1",
+      "symbol": "HDFCBANK",
+      "yf_ticker": "HDFCBANK.NS",
+      "segment": "Equity",
+      "tf": "1H",
+      "strategy": "VWAP_TREND",
+      "direction": "LONG",
+      "entry": 863.8,
+      "target": 877.77,
+      "stop": 857.58,
+      "rr": 2.25,
+      "score": 6,
+      "reason": "VWAP trend \u2191 3-bar VWAP=859",
+      "entry_time": "2026-12-23T14:48:03.452680+05:30",
+      "lot_size": 550,
+      "qty": 1,
+      "current_price": 857.4,
+      "exit_price": 857.58,
+      "exit_reason": "STOP_LOSS",
+      "exit_time": "2026-12-25T15:08:44.482496+05:30",
+      "pnl_pts": -6.22,
+      "pnl_rs": -3421.0,
+      "won": false,
+      "Symbol": "HDFCBANK",
+      "Segment": "Equity",
+      "TF": "1h",
+      "Strategy": "VWAP_TREND",
+      "Direction": "LONG",
+      "Entry \u20b9": 863.8,
+      "Exit \u20b9": 857.58,
+      "Net PnL \u20b9": -3421.0,
+      "PnL %": -0.72,
+      "Charges \u20b9": 0,
+      "Date": "2026-12-23",
+      "Exit Reason": "STOP_LOSS",
+      "Qty": 1
+    },
+    {
+      "id": "f2cd1a49",
+      "symbol": "LT",
+      "yf_ticker": "LT.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "5EMA_CROSS",
+      "direction": "LONG",
+      "entry": 4232.3,
+      "target": 4241.51,
+      "stop": 4227.88,
+      "rr": 2.08,
+      "score": 7,
+      "reason": "5EMA\u00d720EMA bull | E5=4232",
+      "entry_time": "2026-12-24T15:05:14.597488+05:30",
+      "lot_size": 150,
+      "qty": 1,
+      "current_price": 4220.0,
+      "exit_price": 4227.88,
+      "exit_reason": "STOP_LOSS",
+      "exit_time": "2026-12-25T15:08:45.691797+05:30",
+      "pnl_pts": -4.42,
+      "pnl_rs": -663.0,
+      "won": false,
+      "Symbol": "LT",
+      "Segment": "Equity",
+      "TF": "5m",
+      "Strategy": "5EMA_CROSS",
+      "Direction": "LONG",
+      "Entry \u20b9": 4232.3,
+      "Exit \u20b9": 4227.88,
+      "Net PnL \u20b9": -663.0,
+      "PnL %": -0.1,
+      "Charges \u20b9": 0,
+      "Date": "2026-12-24",
+      "Exit Reason": "STOP_LOSS",
+      "Qty": 1
+    },
+    {
+      "id": "58c78eef",
+      "symbol": "LT",
+      "yf_ticker": "LT.NS",
+      "segment": "Equity",
+      "tf": "5M",
+      "strategy": "VWAP_BOUNCE",
+      "direction": "LONG",
+      "entry": 4232.3,
+      "target": 4237.82,
+      "stop": 4229.02,
+      "rr": 1.69,
+      "score": 6,
+      "reason": "VWAP bounce \u2191 VWAP=4231",
+      "entry_time": "2026-12-24T15:05:14.597488+05:30",
+      "lot_size": 150,
+      "qty": 1,
+      "current_price": 4220.0,
+      "exit_price": 4229.02,
+      "exit_reason": "STOP_LOSS",
+      "exit_time": "2026-12-25T15:08:45.730172+05:30",
+      "pnl_pts": -3.28,
+      "pnl_rs": -492.0,
+      "won": false,
+      "Symbol": "LT",
+      "Segment": "Equity",
+      "TF": "5m",
+      "Strategy": "VWAP_BOUNCE",
+      "Direction": "LONG",
+      "Entry \u20b9": 4232.3,
+      "Exit \u20b9": 4229.02,
+      "Net PnL \u20b9": -492.0,
+      "PnL %": -0.08,
+      "Charges \u20b9": 0,
+      "Date": "2026-12-24",
+      "Exit Reason": "STOP_LOSS",
+      "Qty": 1
+    },
+    {
+      "id": "bf2f1633",
+      "symbol": "SUNPHARMA",
+      "yf_ticker": "SUNPHARMA.NS",
+      "segment": "Equity",
+      "tf": "15M",
+      "strategy": "EMA_PULLBACK",
+      "direction": "SHORT",
+      "entry": 2136.7,
+      "target": 2127.61,
+      "stop": 2140.7,
+      "rr": 2.27,
+      "score": 8,
+      "reason": "EMA pull \u2193 E5=2138 E20=2142",
+      "entry_time": "2026-12-24T15:05:14.597488+05:30",
+      "lot_size": 350,
+      "qty": 1,
+      "current_price": 2140.9,
+      "exit_price": 2140.7,
+      "exit_reason": "STOP_LOSS",
+      "exit_time": "2026-12-25T15:08:45.940629+05:30",
+      "pnl_pts": -4.0,
+      "pnl_rs": -1400.0,
+      "won": false,
+      "Symbol": "SUNPHARMA",
+      "Segment": "Equity",
+      "TF": "15m",
+      "Strategy": "EMA_PULLBACK",
+      "Direction": "SHORT",
+      "Entry \u20b9": 2136.7,
+      "Exit \u20b9": 2140.7,
+      "Net PnL \u20b9": -1400.0,
+      "PnL %": -0.19,
+      "Charges \u20b9": 0,
+      "Date": "2026-12-24",
+      "Exit Reason": "STOP_LOSS",
+      "Qty": 1
     }
   ],
-  "capital": 2293218.1,
-  "last_updated": "2026-12-24T15:05:23.922791+05:30",
-  "runs": 95
+  "capital": 2273802.1,
+  "last_updated": "2026-12-25T15:08:54.869819+05:30",
+  "runs": 96
 }
